@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Novelle Creative — Design with intention</title>
 <meta name="description" content="Novelle Creative is a developing creative studio offering graphic design and website design. Design with intention.">
+<meta name="theme-color" content="#302D2A">
+<meta property="og:title" content="Novelle Creative — Design with intention">
+<meta property="og:description" content="Elegant graphic designs and modern websites that bring your ideas and brand vision to life.">
+<meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 fill=%22%23302D2A%22/><text x=%2232%22 y=%2246%22 font-size=%2240%22 text-anchor=%22middle%22 fill=%22%23F4EFE8%22 font-family=%22serif%22>N</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -18,7 +22,7 @@
 <button id="menu" aria-label="Open menu" aria-expanded="false">Menu</button>
 </header>
 
-<main id="m"><noscript><p style="padding:40px">Please turn on JavaScript to view this website.</p></noscript></main>
+<main id="m"></main>
 
 <footer>
 <div class="wrap fgrid">
@@ -34,7 +38,7 @@
 <div>
 <h4>Information</h4>
 <a href="#faq">FAQ</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms and Conditions</a>
-<p class="fsmall" style="margin-top:14px">Contact: Use our official enquiry form.</p>
+<p class="fsmall" style="margin-top:14px">Contact: <a href="#contact" style="display:inline;text-decoration:underline">Use our official enquiry form</a> or email <a href="mailto:novelle.creative.studio0@gmail.com" style="display:inline;text-decoration:underline">novelle.creative.studio0@gmail.com</a></p>
 </div>
 </div>
 <div class="wrap fbase">
@@ -42,6 +46,18 @@
 <p>© 2026 Novelle Creative. All rights reserved.</p>
 </div>
 </footer>
+
+<button id="top" aria-label="Back to top">↑</button>
+
+<script src="pages.js"></script>
 <script src="script.js"></script>
+<script>
+setTimeout(function(){
+  var m=document.getElementById('m');
+  if(m && !m.children.length){
+    m.innerHTML='<div style="padding:60px 24px;max-width:700px;margin:0 auto"><h2>The page content did not load</h2><p>Check that pages.js and script.js are in the repository with exactly those names and that each one is complete.</p></div>';
+  }
+},2500);
+</script>
 </body>
   </html>
