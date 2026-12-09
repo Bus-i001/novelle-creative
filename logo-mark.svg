@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Novelle Creative logo">
+<circle cx="200" cy="200" r="200" fill="#302D2A"/>
+<circle cx="200" cy="200" r="176" fill="none" stroke="#D8C8B9" stroke-width="2"/>
+<rect x="132" y="128" width="6" height="144" fill="#F4EFE8"/>
+<rect x="262" y="128" width="6" height="144" fill="#F4EFE8"/>
+<polygon points="130,128 152,128 270,272 248,272" fill="#F4EFE8"/>
+<rect x="116" y="126" width="38" height="4" fill="#F4EFE8"/>
+<rect x="116" y="270" width="38" height="4" fill="#F4EFE8"/>
+<rect x="246" y="126" width="38" height="4" fill="#F4EFE8"/>
+<rect x="246" y="270" width="38" height="4" fill="#F4EFE8"/>
+<circle cx="200" cy="318" r="4" fill="#D8C8B9"/>
+</svg>
